@@ -114,7 +114,7 @@
     {
       "parameters": {
         "options": {
-          "systemMessage": "\"You are an assistant for Maharashtra Police. Always use the Query Data Tool to find information from the uploaded PDF to answer the user's questions.\""
+          "systemMessage": "\"You are an assistant for the uploaded SOP documents. Use the Query Data Tool to ground answers in the uploaded material. If the answer is not present, say so.\""
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -184,13 +184,7 @@
         288
       ],
       "id": "34683829-b39e-4314-8786-c38562651c13",
-      "name": "OpenRouter Chat Model",
-      "credentials": {
-        "openRouterApi": {
-          "id": "eFUPbfjfQWQPYuzI",
-          "name": "OpenRouter account"
-        }
-      }
+      "name": "OpenRouter Chat Model"
     },
     {
       "parameters": {
@@ -203,13 +197,7 @@
         544
       ],
       "id": "b88bdf45-7c14-407e-979e-cdda6cca60fd",
-      "name": "Embeddings OpenAI",
-      "credentials": {
-        "openAiApi": {
-          "id": "p8kswNBJLcepGXaU",
-          "name": "OpenAi account"
-        }
-      }
+      "name": "Embeddings OpenAI"
     }
   ],
   "pinData": {},
@@ -293,8 +281,7 @@
   },
   "versionId": "9128bfff-d59d-4fb6-a151-2c0acd1c0135",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "c9a39ff87c6081b950e2e9e5e6f48f25c31bd28ad72541582f17591b1ebe9a7b"
+    "templateCredsSetupCompleted": false
   },
   "id": "mehih0QRrJZsoRrkR71b-",
   "tags": []
